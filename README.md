@@ -72,11 +72,11 @@ Its three scripts run as root, as every plugin's configd actions do: the collect
 
 ## Install
 
-Probes installs from a package repository, [os-plugins](https://pkgs.dhir.net/) (it isn't in the official plugin list: [plugins there wrap FreeBSD ports](https://github.com/opnsense/plugins/issues/5854)). Add the repository once, on the OPNsense box itself, from the console (option 8, *Shell*) or SSH, as root:
+Probes installs from a package repository, [os-plugins](https://pkgs.dhir.net/os-plugins/) (it isn't in the official plugin list: [plugins there wrap FreeBSD ports](https://github.com/opnsense/plugins/issues/5854)). Add the repository once, on the OPNsense box itself, from the console (option 8, *Shell*) or SSH, as root:
 
 ```sh
-fetch -o /usr/local/etc/ssl/dhir-os-plugins.pub https://pkgs.dhir.net/dhir-os-plugins.pub
-fetch -o /usr/local/etc/pkg/repos/dhir-os-plugins.conf https://pkgs.dhir.net/dhir-os-plugins.conf
+fetch -o /usr/local/etc/ssl/dhir-os-plugins.pub https://pkgs.dhir.net/os-plugins/dhir-os-plugins.pub
+fetch -o /usr/local/etc/pkg/repos/dhir-os-plugins.conf https://pkgs.dhir.net/os-plugins/dhir-os-plugins.conf
 pkg update
 ```
 
